@@ -1,5 +1,7 @@
 # RzFire
 
+![RzFire](logo.png)
+
 Efecto de fuego para el teclado **Razer Ornata Chroma** sin Razer Synapse.
 
 - Degradado rojo arriba → naranja abajo, con parpadeo y movimiento de llamas.

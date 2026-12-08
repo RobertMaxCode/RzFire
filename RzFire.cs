@@ -36,7 +36,9 @@ namespace RzFire
             menu.Items.Add("Salir", null, delegate { Exit(); });
 
             tray = new NotifyIcon();
-            tray.Icon = SystemIcons.Application;
+            try { tray.Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath); }
+            catch { tray.Icon = SystemIcons.Application; }
+            if (tray.Icon == null) tray.Icon = SystemIcons.Application;
             tray.Text = "RzFire - iniciando...";
             tray.Visible = true;
             tray.ContextMenuStrip = menu;
