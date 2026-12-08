@@ -13,7 +13,7 @@ Efecto de fuego para el teclado **Razer Ornata Chroma** sin Razer Synapse.
 
 - Windows 10/11.
 - Razer Ornata Chroma (USB VID `0x1532`, PID `0x021E`).
-- Cerrar Razer Synapse. Si Synapse está abierto, ambos pelean por el teclado y el efecto puede saltar.
+- No requiere Razer Synapse ni Chroma SDK: probado con ambos neutralizados/desinstalados. Si tienes Synapse instalado y abierto, ciérralo: ambos pelean por el teclado.
 
 ## Uso
 
@@ -52,3 +52,4 @@ Usa el compilador de .NET Framework 4.x incluido en Windows (`csc.exe`). No hace
 - Solo está calibrado para la Ornata Chroma (PID `0x021E`).
 - No controla el ratón ni otros dispositivos Razer.
 - El efecto lo mantiene la app en ejecución; si la cierras, el teclado se queda en el último frame.
+- Probado sin software de Razer: los drivers HID genéricos de Windows bastan para controlar la luz.
